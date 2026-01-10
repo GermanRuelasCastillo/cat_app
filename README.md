@@ -97,7 +97,7 @@ flutter test
 
 ## Autor
 
-German - Tech Lead @ Pragma
+German Elard Ruelas Castillo
 
 ## Licencia
 
